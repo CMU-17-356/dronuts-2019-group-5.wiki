@@ -1,6 +1,6 @@
 # Homework 3 Paper Prototypes
 
-## Bobbie
+## Rui
 
 ### Customer
 <img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/bobbiec_menu_list.jpg" height="400px">
@@ -15,11 +15,11 @@
 ## Bobbie
 
 ### Customer
-<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Customer_Splitscreen.jpg" height="400px">
-<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Customer_Receipt.jpg" height="400px">
-<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Customer_Fun.jpg" height="400px">  
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Customer_Splitscreen.JPG" height="400px">
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Customer_Receipt.JPG" height="400px">
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Customer_Fun.JPG" height="400px">  
 
 ### Employee
-<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Employee_Orderlist.jpg" height="400px">
-<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Employee_StatusTracker.jpg" height="400px">
-<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Employee_Todo.jpg" height="400px">  
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Employee_Orderlist.JPG" height="400px">
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Employee_StatusTracker.JPG" height="400px">
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Employee_Todo.JPG" height="400px">  

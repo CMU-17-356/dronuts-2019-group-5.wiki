@@ -1,6 +1,6 @@
 # Homework 3 Paper Prototypes
 
-## Rui
+## Bobbie
 
 ### Customer
 <img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/bobbiec_menu_list.jpg" height="400px">
@@ -12,13 +12,15 @@
 <img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/bobbiec_incoming_orders.jpg" height="400px">
 <img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/bobbiec-analytics.jpg" height="400px">  
 
-## Bobbie
+## Rui
 
 ### Customer
 ### Splitscreen
 <img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Customer_Splitscreen.JPG" height="400px">
+
 ### Receipt Style
 <img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Customer_Receipt.JPG" height="400px">
+
 ### Fun Style
 <img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Customer_Fun.JPG" height="400px">  
 

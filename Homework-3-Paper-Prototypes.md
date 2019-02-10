@@ -27,7 +27,9 @@
 ### Employee
 ### Order list
 <img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Employee_Orderlist.JPG" height="400px">
+
 ### Status tracker
 <img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Employee_StatusTracker.JPG" height="400px">
+
 ### To do list
 <img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Employee_Todo.JPG" height="400px">  

@@ -38,6 +38,11 @@
 
 ## Yasmine
 
-<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-customer-howitworks.jpeg" height="400px" style="transform: rotate(-90deg);">
-<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-customer-aboutus.jpeg" height="400px style="transform: rotate(-90deg);"">
-<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-customer-menu.jpeg" height="400px style="transform: rotate(-90deg);"">
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-customer-howitworks.jpeg" height="400px" style="transform:rotate(-90deg);">
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-customer-aboutus.jpeg" height="400px style="transform:rotate(-90deg);">
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-customer-menu.jpeg" height="400px style="transform:rotate(-90deg);">
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-baker-drones.jpeg" height="400px style="transform:rotate(-90deg);">
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-baker-orders.jpeg" height="400px style="transform:rotate(-90deg);">
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-baker-stats.jpeg" height="400px style="transform:rotate(-90deg);">
+
+

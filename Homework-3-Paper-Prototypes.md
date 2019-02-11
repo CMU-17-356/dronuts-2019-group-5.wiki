@@ -24,6 +24,7 @@
 ### Fun Style
 <img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Customer_Fun.JPG" height="400px">  
 
+
 ### Employee
 ### Order list
 <img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Employee_Orderlist.JPG" height="400px">
@@ -33,3 +34,10 @@
 
 ### To do list
 <img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/Rui_Employee_Todo.JPG" height="400px">  
+
+
+## Yasmine
+
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-customer-howitworks.jpeg" height="400px" style="transform: rotate(-90deg);">
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-customer-aboutus.jpeg" height="400px style="transform: rotate(-90deg);"">
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-customer-menu.jpeg" height="400px style="transform: rotate(-90deg);"">

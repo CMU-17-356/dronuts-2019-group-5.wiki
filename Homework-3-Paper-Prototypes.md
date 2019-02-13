@@ -46,3 +46,11 @@
 <img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-baker-stats.jpeg" height="400px" style="transform:rotate(-90deg);"></img>
 
 
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-customer-howitwork.jpeg" height="400px" style="transform:rotate(90deg);"></img>
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-customer-about.jpeg" height="400px" style="transform:rotate(-90deg);"></img>
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-customer--menu.jpeg" height="400px" style="transform:rotate(-90deg);"></img>
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-baker-drone.jpeg" height="400px" style="transform:rotate(-90deg);"></img>
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-baker-order.jpeg" height="400px" style="transform:rotate(-90deg);"></img>
+<img src="https://raw.githubusercontent.com/CMU-17-356/dronuts-2019-group-5/master/wiki/images/yasmine-baker-stat.jpeg" height="400px" style="transform:rotate(-90deg);"></img>
+
+
